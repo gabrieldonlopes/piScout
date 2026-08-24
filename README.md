@@ -29,7 +29,7 @@ O projeto foi construído com a finalidade de otimizar a prospecção comercial 
 
 ```bash
 # 1. Clone o repositório (ou crie a pasta do projeto se estiver configurando manualmente)
-git clone [https://github.com/sua-org/piscout.git](https://github.com/sua-org/piscout.git)
+git clone https://github.com/gabrieldonlopes/piScout.git
 cd piscout
 
 # 2. Crie e ative um ambiente virtual (recomendado)
