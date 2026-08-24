@@ -56,7 +56,7 @@ crwl https://minha-empresa.com --deep-crawl bfs --max-pages 10 > sua-empresa.md
 python piscout.py https://empresa-alvo.com --prompt prompt.txt --source sua-empresa.md --output relatorio_benchmark.md
 
 # Dica 1: Alternativamente, você pode deixar o PiScout raspar a Source de forma automática usando a flag:
-# python piscout.py [https://empresa-alvo.com](https://empresa-alvo.com) --source-url [https://minha-empresa.com](https://minha-empresa.com)
+# python piscout.py https://empresa-alvo.com --source-url https://minha-empresa.com
 
 # Dica 2: Para visualizar todos os parâmetros opcionais, utilize:
 python piscout.py --help
